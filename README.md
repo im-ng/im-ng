@@ -1,20 +1,38 @@
 ## Hi, I'm known as Ng 👋
 
-I am a software engineer by profession and a poet by heart, although I remain unknown. I’ve been in the software industry for a while and mostly worked on internal tools for different enterprises.
+I am software engineer by profession. I've spent my career building 
+internal tools, release pipelines, and Kubernetes systems. 
 
-I use my technical skills to solve difficult issues, but my poetry is a tapestry of my emotions and thoughts.
+I'm a polyglot. I've written Go, Java, Swift, and Python, and 
+now I spend most of my time in Zig.
 
-My experience includes Go, Zig, Android, JavaScript apps, DevOps releases and Kubernetes. I'm eager to bring a fresh perspective to every project I am involved in. (unique issues as well)
+In my own time, I write small programs. I like knowing exactly what the
+machine is doing, so I keep memory explicit and ship one binary. 
 
-Outside of my 9-5 job, I usually get busy with reading and writing. Lately, I find myself interested in **Zig**🦎 to begin writing a basic microservice framework for my own needs.
+Each program does one job, and it stays easy to read later.
 
-![lang](./embed.svg)
+When I step away from the keyboard, I read and write poetry, and
+play some cricket.
 
-**Recent Projects**
+![most used languages](./languages.svg)
 
-- [asciigraph](https://github.com/im-ng/asciigraph) Zig module to flush console ascii line graphs ╭┈╯
-- [cronz](https://github.com/im-ng/cronz) Zero allocation task scheduler written in zig
-- [zero](https://github.com/im-ng/zero) Simple opinionated microservice web framework aims for zero allocation and zero memory leak. 🏗️
-- [Eva](https://github.com/im-ng/eva) A high-performance, single-binary AI agent runtime written in Zig (AI Assisted) 👾
-- [zf](https://github.com/im-ng/zf) System information CLI tool written in Zig (AI) ⚙️
-- [kakka](https://github.com/im-ng/kakka) A minimalist task manager with Kanban and Todo list views. (AI)
+## Projects
+
+- `◉` **[zero](https://github.com/im-ng/zero)**         It builds microservices as one binary. No garbage collection, no leaks, and 30+ integrations.
+- `├─` **[cronz](https://github.com/im-ng/cronz)**      A scheduler that uses crontab notation. It repeats Zig functions with pre-allocation, down to the second.
+- `├─` **[failsafe.zig](https://github.com/im-ng/failsafe.zig)** Resilience patterns for Zig function calls. You configure them in code or in JSON.
+- `├─` **[cassandra.zig](https://github.com/im-ng/cassandra.zig)** A minimal Cassandra (CQL) client in Zig.
+- `├─` **[eva](https://github.com/im-ng/eva)** An AI agent runtime in one binary.
+- `├─` **[zf](https://github.com/im-ng/zf)** A Neofetch-style system info tool, can be added as zig module.
+- `├─` **[mongodb.zig](https://github.com/im-ng/mongodb.zig)** A native MongoDB driver in Zig.
+- `└─` **[mysql.zig](https://github.com/im-ng/mysql.zig)** A native MySQL driver in Zig.
+- `├─` **loom** Temporal-style workflows in one Zig binary. (coming soon)
+- `├─` **coin** A data engine built on `zero`. It moves and reshapes data with little configuration. (coming soon)
+- `├─` **[kakka](https://github.com/im-ng/kakka)** A Kanban and Todo task manager. (least worked)
+- `├─` **[asciigraph](https://github.com/im-ng/asciigraph)** It draws line graphs in the terminal ╭┈╯. (least worked)
+
+## Now
+
+- I'm building `zero` and its ecosystem: `loom` for workflows, `coin` for data.
+- I'm writing database drivers in Zig: Cassandra, MongoDB, and MySQL.
+- I'm learning how Zig works at compile time.
