@@ -1,25 +1,20 @@
 ## Hi, I'm known as Ng 👋
 
-I am software engineer by profession. I've spent my career building 
-internal tools, release pipelines, and Kubernetes systems. 
+I am a software engineer by profession. I've spent my career building internal tools, release pipelines, and Kubernetes systems for enterprises.
 
-I'm a polyglot. I've written Go, Java, Swift, and Python, and 
-now I spend most of my time in Zig.
+I'm a polyglot. I've written Go, Java, Swift, and Python, and now I spend most of my time in Zig, and building foundations that I care about.
 
-In my own time, I write small programs. I like knowing exactly what the
-machine is doing, so I keep memory explicit and ship one binary. 
+In my own time, I write small programs. I like knowing exactly what the machine is doing, so I keep memory explicit and ship one binary. Each program does one job, and it stays easy to read later.
 
-Each program does one job, and it stays easy to read later.
-
-When I step away from the keyboard, I read and write poetry, and
-play some cricket.
+When I step away from the keyboard, I read and write poetry, and play some cricket.
 
 ![most used languages](./languages.svg)
 
 ## Projects
 
-- `◉` **[zero](https://github.com/im-ng/zero)**         It builds microservices as one binary. No garbage collection, no leaks, and 30+ integrations.
-- `├─` **[cronz](https://github.com/im-ng/cronz)**      A scheduler that uses crontab notation. It repeats Zig functions with pre-allocation, down to the second.
+- `◉` **[zync](https://github.com/im-ng/zync)** A minimal remote desktop server in Zig (0.6 MB)
+- `◉` **[zero](https://github.com/im-ng/zero)** It builds microservices as one binary. No garbage collection, no leaks, and 30+ integrations.
+- `├─` **[cronz](https://github.com/im-ng/cronz)** A scheduler that uses crontab notation. It repeats Zig functions with pre-allocation, down to the second.
 - `├─` **[failsafe.zig](https://github.com/im-ng/failsafe.zig)** Resilience patterns for Zig function calls. You configure them in code or in JSON.
 - `├─` **[cassandra.zig](https://github.com/im-ng/cassandra.zig)** A minimal Cassandra (CQL) client in Zig.
 - `├─` **[eva](https://github.com/im-ng/eva)** An AI agent runtime in one binary.
